@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>단위 변환기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>단위 변환기</h1>
+    
+    <div class="category-tabs">
+      <button class="tab-btn active" data-category="length">길이</button>
+      <button class="tab-btn" data-category="weight">무게</button>
+      <button class="tab-btn" data-category="temperature">온도</button>
+      <button class="tab-btn" data-category="area">면적</button>
+      <button class="tab-btn" data-category="time">시간</button>
+      <button class="tab-btn" data-category="volume">부피</button>
+      <button class="tab-btn" data-category="energy">에너지</button>
+      <button class="tab-btn" data-category="power">전력</button>
+      <button class="tab-btn" data-category="pressure">압력</button>
+      <button class="tab-btn" data-category="speed">속도</button>
+      <button class="tab-btn" data-category="data">데이터</button>
+    </div>
+
+    <div class="converter">
+      <div class="input-group">
+        <input type="number" id="inputValue" placeholder="값 입력" />
+        <select id="inputUnit">
+          <!-- 길이 단위 (기본) -->
+          <option value="m">미터 (m)</option>
+          <option value="cm">센티미터 (cm)</option>
+          <option value="mm">밀리미터 (mm)</option>
+          <option value="km">킬로미터 (km)</option>
+          <option value="in">인치 (in)</option>
+          <option value="ft">피트 (ft)</option>
+          <option value="yd">야드 (yd)</option>
+          <option value="mi">마일 (mi)</option>
+        </select>
+      </div>
+      
+      <div class="arrow">⇄</div>
+      
+      <div class="input-group">
+        <input type="number" id="outputValue" placeholder="결과" readonly />
+        <select id="outputUnit">
+          <!-- 길이 단위 (기본) -->
+          <option value="m">미터 (m)</option>
+          <option value="cm">센티미터 (cm)</option>
+          <option value="mm">밀리미터 (mm)</option>
+          <option value="km">킬로미터 (km)</option>
+          <option value="in">인치 (in)</option>
+          <option value="ft">피트 (ft)</option>
+          <option value="yd">야드 (yd)</option>
+          <option value="mi">마일 (mi)</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="quick-convert">
+      <button class="quick-btn" data-from="cm" data-to="inch">cm → inch</button>
+      <button class="quick-btn" data-from="ft" data-to="m">ft → m</button>
+      <button class="quick-btn" data-from="kg" data-to="lb">kg → lb</button>
+      <button class="quick-btn" data-from="c" data-to="f">°C → °F</button>
+      <button class="quick-btn" data-from="l" data-to="gallon">L → gallon</button>
+      <button class="quick-btn" data-from="GB" data-to="MB">GB → MB</button>
+    </div>
+    
+    <div id="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
